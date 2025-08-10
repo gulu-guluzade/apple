@@ -1,0 +1,475 @@
+/* *************** Reset *************** */
+* {
+  /*Box model stuff*/
+  margin: 0;
+  padding: 0;
+  /*Typography stuff*/
+  text-decoration: none;
+  /*Miscellaneous*/
+  box-sizing: border-box;
+}
+
+/* *************** Body *************** */
+body {
+  /*Typography stuff*/
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 1);
+}
+
+/* *************** All Buttons *************** */
+button {
+  /*Box model stuff*/
+  border: none;
+  background-color: inherit;
+  /*Miscellaneous*/
+  cursor: pointer;
+}
+
+/* *************** All Links *************** */
+a {
+  /*Typography stuff*/
+  color: inherit;
+}
+
+/* *************** Container *************** */
+.container {
+  /*Box model stuff*/
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* *************** Header *************** */
+header {
+  /*Box model stuff*/
+  background: url("../images/header-bc.jpg") center no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+/* *************** Top Bar *************** */
+.top-bar,
+.top-bar__nav,
+.top-bar__buttons {
+  /*Display stuff*/
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /*Miscellaneous*/
+  gap: 0 30px;
+}
+
+.top-bar {
+  /*Box model stuff*/
+  padding: 18px 0;
+}
+
+.top-bar__search img:hover {
+  /*Manipulations stuff*/
+  opacity: 0.7;
+}
+
+/* *************** Hero *************** */
+.hero {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /*Box model stuff*/
+  margin-top: 51px;
+  /*Typography stuff*/
+  text-align: center;
+}
+
+.hero__title {
+  /*Typography stuff*/
+  font-size: 56px;
+  font-weight: 700;
+  color: rgba(245, 245, 247, 1);
+  /*Miscellaneous*/
+  line-height: 60px;
+}
+
+.hero__desc {
+  /*Box model stuff*/
+  max-width: 566px;
+  margin: 10px 0 20px;
+  /*Typography stuff*/
+  font-size: 28px;
+  color: rgba(110, 110, 115, 1);
+  /*Miscellaneous*/
+  line-height: 31px;
+}
+
+.hero__link {
+  /*Typography stuff*/
+  font-size: 21px;
+  color: rgba(41, 151, 255, 1);
+  /*Miscellaneous*/
+  line-height: 29px;
+}
+
+/* *************** Banner *************** */
+.banner {
+  /*Box model stuff*/
+  background: url("../images/banner.jpg") center no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+/* *************** Products *************** */
+.products {
+  /*Display stuff*/
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  /*Box model stuff*/
+  padding: 12px;
+  /*Typography stuff*/
+  color: rgba(29, 29, 31, 1);
+  /*Miscellaneous*/
+  gap: 12px;
+}
+
+.products__item {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /*Box model stuff*/
+  width: calc((100% - 12px) / 2);
+  height: 636px;
+  padding-top: 55px;
+}
+
+.products__title {
+  /*Typography stuff*/
+  font-size: 40px;
+  font-weight: bold;
+  /*Miscellaneous*/
+  line-height: 44px;
+}
+
+.products__desc {
+  /*Box model stuff*/
+  margin: 2px 0 13px;
+  /*Typography stuff*/
+  font-size: 21px;
+  /*Miscellaneous*/
+  line-height: 26px;
+  letter-spacing: 0.34px;
+}
+
+.products__links-wrap {
+  /*Display stuff*/
+  display: flex;
+  align-items: center;
+  /*Miscellaneous*/
+  gap: 0 20px;
+}
+
+.products__link {
+  /*Typography stuff*/
+  font-size: 17px;
+  color: rgba(41, 151, 255, 1);
+  /*Miscellaneous*/
+  line-height: 21px;
+}
+
+/* *************** Products Item 1 *************** */
+.products__item-1 {
+  /*Box model stuff*/
+  width: 100%;
+  height: 100vh;
+  background: url("../images/products-img-1.jpg") center no-repeat;
+  background-size: cover;
+}
+
+.products__item-1 .products__title {
+  /*Typography stuff*/
+  font-size: 56px;
+  /*Miscellaneous*/
+  line-height: 60px;
+  letter-spacing: -0.28px;
+}
+
+.products__item-1 .products__desc {
+  /*Typography stuff*/
+  font-size: 28px;
+  /*Miscellaneous*/
+  line-height: 31px;
+  letter-spacing: 0.11px;
+}
+
+/* *************** Products Item 2 *************** */
+.products__item-2 {
+  /*Box model stuff*/
+  background: url("../images/products-img-2.jpg") center no-repeat;
+  background-size: cover;
+  /*Typography stuff*/
+  color: rgba(245, 245, 247, 1);
+}
+
+/* *************** Products Item 3 *************** */
+.products__item-3 {
+  /*Box model stuff*/
+  background: url("../images/products-img-3.jpg") center no-repeat;
+  background-size: cover;
+}
+
+/* *************** Products Item 4 *************** */
+.products__item-4 {
+  /*Box model stuff*/
+  background: url("../images/products-img-4.jpg") center no-repeat;
+  background-size: cover;
+}
+
+.products__item-4 .products__title {
+  /*Box model stuff*/
+  margin-top: 7px;
+}
+
+/* *************** Products Item 5, 6, 7. *************** */
+.products__item-5 {
+  /*Box model stuff*/
+  background: url("../images/products-img-5.jpg") center no-repeat;
+  background-size: cover;
+}
+
+.products__item-5 .products__title-wrap,
+.products__item-6 .products__title-wrap,
+.products__item-7 .products__title-wrap {
+  /*Display stuff*/
+  display: flex;
+  align-items: center;
+  /*Miscellaneous*/
+  gap: 5px;
+}
+
+.products__item-5 .products__title {
+  /*Typography stuff*/
+  color: rgba(255, 255, 255, 1);
+}
+
+.products__item-5 .products__title-wrap img,
+.products__item-6 .products__title-wrap img,
+.products__item-7 .products__title-wrap img {
+  /*Positioning stuff*/
+  position: relative;
+  top: -5px;
+}
+
+.products__item-5 span {
+  /*Typography stuff*/
+  font-weight: bold;
+  color: rgb(204, 33, 39);
+}
+
+.products__item-5 .products__desc {
+  /*Box model stuff*/
+  margin: 11px 0 13px;
+  /*Typography stuff*/
+  color: rgba(255, 255, 255, 1);
+}
+
+/* *************** Products Item 6, 7. *************** */
+.products__item-6 {
+  /*Box model stuff*/
+  background: url("../images/products-img-6.jpg") center no-repeat;
+  background-size: cover;
+}
+
+.products__item-6 span {
+  /*Typography stuff*/
+  font-weight: bold;
+  color: rgb(253, 122, 44);
+}
+
+.products__item-6 .products__desc {
+  /*Box model stuff*/
+  margin: 10px 0 13px;
+}
+/* *************** Products Item 7 *************** */
+.products__item-7 {
+  /*Box model stuff*/
+  background: url("../images/products-img-7.jpg") center no-repeat;
+  background-size: cover;
+}
+
+.products__item-7 .products__desc {
+  /*Box model stuff*/
+  width: 295px;
+  margin: 9px 0 13px;
+  /*Typography stuff*/
+  text-align: center;
+}
+
+/* *************** Footer *************** */
+footer {
+  /*Box model stuff*/
+  background-color: rgba(245, 245, 247, 1);
+}
+
+/* *************** Disclaimer *************** */
+
+.disclaimer {
+  /*Box model stuff*/
+  padding: 20px 0 30px;
+}
+
+.disclaimer__content {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  /*Miscellaneous*/
+  gap: 13px;
+}
+
+.disclaimer__text {
+  /*Typography stuff*/
+  font-size: 12px;
+  text-align: justify;
+  color: rgba(110, 110, 115, 1);
+  /*Miscellaneous*/
+  line-height: 16px;
+}
+
+.disclaimer__link {
+  /*Typography stuff*/
+  color: rgba(66, 66, 69, 1);
+}
+
+/* *************** Menu *************** */
+.menu__content {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /*Box model stuff*/
+  height: 480px;
+  padding-top: 21px;
+  border-top: 1px solid rgba(210, 210, 215, 1);
+  /*Miscellaneous*/
+  gap: 26px 0;
+}
+
+.menu__column {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  /*Miscellaneous*/
+  gap: 11px 0;
+}
+
+.menu__heading {
+  /*Typography stuff*/
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(29, 29, 31, 1);
+  /*Miscellaneous*/
+  line-height: 16px;
+  letter-spacing: -0.12px;
+}
+
+.menu__nav {
+  /*Display stuff*/
+  display: flex;
+  flex-direction: column;
+  /*Miscellaneous*/
+  gap: 12px 0;
+}
+
+.menu__item {
+  /*Typography stuff*/
+  font-size: 12px;
+  color: rgba(66, 66, 69, 1);
+  /*Miscellaneous*/
+  line-height: 16px;
+}
+
+.menu__column-1,
+.menu__column-4 {
+  /*Box model stuff*/
+  height: 100%;
+}
+
+.menu__extra-info {
+  /*Box model stuff*/
+  padding: 35px 0 10px;
+  border-bottom: 1px solid rgba(210, 210, 215, 1);
+}
+
+.menu__extra-info p {
+  /*Typography stuff*/
+  font-size: 12px;
+  color: rgba(110, 110, 115, 1);
+  /*Miscellaneous*/
+  line-height: 16px;
+}
+
+.menu__extra-info a {
+  /*Typography stuff*/
+  color: rgba(0, 102, 204, 1);
+}
+
+/* *************** Legal *************** */
+.legal {
+  /*Display stuff*/
+  display: flex;
+  align-items: center;
+  /*Box model stuff*/
+  padding: 4px 0 29px;
+  /*Typography stuff*/
+  font-size: 12px;
+  color: rgba(66, 66, 69, 1);
+  /*Miscellaneous*/
+  gap: 0 30px;
+  line-height: 16px;
+}
+
+.legal__copyright {
+  /*Typography stuff*/
+  color: rgba(110, 110, 115, 1);
+}
+
+.legal__links {
+  /*Display stuff*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.legal__links a {
+  /*Positioning stuff*/
+  position: relative;
+  /*Box model stuff*/
+  margin: 0 11px;
+}
+
+.legal__links a::after {
+  /*Display stuff*/
+  content: "";
+  display: inline-block;
+  /*Positioning stuff*/
+  position: absolute;
+  right: -11px;
+  top: 0;
+  /*Box model stuff*/
+  width: 1px;
+  height: 100%;
+  background-color: rgba(210, 210, 215, 1);
+}
+
+.legal__links a:last-child::after {
+  /*Display stuff*/
+  display: none;
+}
+
+.legal__region {
+  /*Display stuff*/
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: flex-end;
+}
